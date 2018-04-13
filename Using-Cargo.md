@@ -58,6 +58,6 @@ domain-coloring = { git = "https://github.com/pmodl/rust-domain-coloring", branc
 ```
 Finally, in `src/main.rs`, add the following:
 
-```
+```rust
 use domain-coloring::*;
 ```
