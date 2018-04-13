@@ -61,3 +61,14 @@ Finally, in `src/main.rs`, add the following:
 ```rust
 use domain-coloring::*;
 ```
+
+## Running your program with `cargo`
+
+Cargo will automatically include the necessary dependencies when building your project. When ready, simply run on of the following commands from anywhere under `your-project-name`:
+
+```sh
+cargo build           # creates an unoptimized build at target/debug/your-project-name
+cargo run             # creates an unoptimized build at target/debug/your-project-name and runs it
+cargo build --release # creates an optimized build at target/release/your-project-name
+cargo run --release   # creates an optimized build at target/release/your-project-name and runs it
+```
