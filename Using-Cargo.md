@@ -25,7 +25,7 @@ If `rustc`/`cargo` is not available for your distro, you can install it separate
 curl -sSf https://static.rust-lang.org/rustup.sh | sh
 ```
 **Know the dangers of `curl $* | sh` !** You may prefer inspecting the script before running it:
-```
+```sh
 curl -sSf https://static.rust-lang.org/rustup.sh > rustup.sh
 $PAGER rustup.sh   # inspect the install script
 sh rustup.sh       # run it
