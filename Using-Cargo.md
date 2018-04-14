@@ -48,7 +48,7 @@ You may also have a `.git` directory and a `.gitignore` file.
 
 ## Adding `domain-coloring` to your project
 
-Currently, domain-coloring is not on `crates.io`, but you can still add it as a dependency.
+Currently, `domain-coloring` is not on [crates.io](https://crates.io/), but you can still add it as a dependency.
 
 Edit `Cargo.toml` and add/edit the `[dependencies]` section:
 
