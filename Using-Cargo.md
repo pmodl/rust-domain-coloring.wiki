@@ -64,7 +64,7 @@ extern crate domain-coloring;
 
 ## Running your program with `cargo`
 
-Cargo will automatically include the necessary dependencies when building your project. When ready, simply run one of the following commands from anywhere under `your-project-name`:
+Cargo will automatically include the necessary dependencies when building your project. Here are some commands to get you started:
 
 ```sh
 cargo update          # install missing dependencies and update version information
